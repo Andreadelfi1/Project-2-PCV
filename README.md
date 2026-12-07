@@ -87,7 +87,7 @@ Pengujian dilakukan pada `133 frame` video berjalan (dari frame ke-80 hingga akh
 
 > **Catatan:** Nilai `tinggi_orang` memiliki variasi (`std = 34.6 cm`) karena pada bagian akhir video subjek berjalan sangat dekat ke kamera sehingga bagian kepala/kaki keluar dari batas frame. Pada frame awal ketika seluruh tubuh terlihat utuh (`hasil_frame.png`), tinggi orang terukur `181.1 cm` pada jarak `343 cm` dan objek terukur `13.8 x 7.1 cm` pada jarak `304 cm`.
 
-| Frame Awal Tracking (`Z_orang = 343 cm`) | Subjek Berjalan Mendekat (`Z_orang = 290 cm`) |
+| Frame Awal Tracking (`T orang = 190 cm`) | (`T orang = 136 cm`) |
 | :---: | :---: |
 | ![Hasil Stereo Frame Awal](hasil_frame.png) | ![Hasil Stereo Frame Tengah](hasil_frame_mid.png) |
 
