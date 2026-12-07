@@ -1,11 +1,5 @@
-"""Pembanding SATU kamera (kiri) dari video yang sama. Tidak ada isian manual.
-
-Satu kamera hanya bisa memberi ukuran dalam PIKSEL.
-Jarak (cm) dan ukuran sebenarnya (cm) tidak bisa dihitung, ditandai X.
-
-Cara pakai:  python mono.py        (take 1)
-             python mono.py 2      (take 2)
-Saat video jalan : spasi = berhenti di frame ini | a = lacak otomatis (piksel) | q = keluar
+"""
+Saat video jalan : space = berhenti di frame ini | a = lacak otomatis (piksel) | q = keluar
 Saat berhenti    : 1-5 = pilih besaran, lalu klik 2 titik
                    a = lacak otomatis (piksel) mulai frame ini
                    s = simpan gambar | n = lanjut video | q = keluar

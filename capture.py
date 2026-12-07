@@ -1,5 +1,4 @@
-"""Ambil gambar chessboard dan rekam video. Kalibrasi ada di calibrate.py.
-Urutan tombol:  Gambar chessboard tersimpan OTOMATIS saat papan terdeteksi dan diam
+""" chessboard tersimpan OTOMATIS saat papan terdeteksi dan diam
 a = nyala/mati simpan otomatis | s = simpan manual | r = mulai/berhenti rekam | q = keluar
 """
 import os
